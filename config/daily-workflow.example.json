@@ -1,0 +1,16 @@
+{
+  "timezone": "Asia/Seoul",
+  "targetTime": "07:00",
+  "shortlistSize": 20,
+  "validDays": 90,
+  "defaultDeliveryChannel": "telegram:367784816",
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/news/", "type": "company-blog"},
+    {"name": "Anthropic", "url": "https://www.anthropic.com/news", "type": "company-blog"},
+    {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/", "type": "company-blog"},
+    {"name": "Cloudflare Blog", "url": "https://blog.cloudflare.com/", "type": "company-blog"},
+    {"name": "GitHub Blog", "url": "https://github.blog/", "type": "company-blog"},
+    {"name": "Reddit Artificial", "url": "https://www.reddit.com/r/artificial/", "type": "reddit"},
+    {"name": "Reddit MachineLearning", "url": "https://www.reddit.com/r/MachineLearning/", "type": "reddit"}
+  ]
+}

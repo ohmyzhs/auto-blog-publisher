@@ -1,0 +1,19 @@
+{
+  "language": "ko",
+  "tone": "clear, insightful, practical",
+  "targetAudience": "technically curious readers interested in global IT trends",
+  "titleStyle": "specific and non-clickbait",
+  "minRelatedSources": 2,
+  "preferSections": [
+    "무슨 일이 있었나",
+    "왜 중요한가",
+    "업계에 미치는 영향",
+    "핵심 takeaway"
+  ],
+  "forbiddenPatterns": [
+    "단순 번역투",
+    "근거 없는 과장",
+    "출처 없는 단정",
+    "불필요한 감탄사 남발"
+  ]
+}

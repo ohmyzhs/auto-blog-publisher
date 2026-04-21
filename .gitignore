@@ -1,0 +1,16 @@
+# Secrets and local config
+config/blogger-config.json
+config/*.local.json
+.env
+.env.*
+
+# Runtime/state
+data/*.db
+runtime/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Optional local artifacts
+artifacts/
+dist/
